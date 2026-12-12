@@ -30,7 +30,6 @@ function findMinStepsFromAvailableEntrancesInMatrixToTargetCell(matrix, target, 
     const queue = createQueue(matrix, visited, util);
     let stepsFromStart = 1;
 
-
     while (!queue.isEmpty()) {
 
         let currentRoundSize = queue.size();
